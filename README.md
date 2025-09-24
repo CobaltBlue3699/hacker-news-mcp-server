@@ -1,12 +1,8 @@
-# 專案：Hacker News MCP 伺服器
+# Hacker News MCP Server
 
 ## 摘要
 
 本專案旨在開發一個遵循模型上下文協定（Model Context Protocol, MCP）的伺服器。此伺服器將作為一個中介層，讓大型語言模型（LLM）能夠安全、快速地存取 Hacker News 的即時資訊，從而提供更具時效性與價值的回覆。
-
-## 核心問題
-
-大型語言模型的知識有其時間限制，無法即時獲取如 Hacker News 這類新聞網站的最新動態。本專案透過 MCP 伺服器，為模型提供了一個標準化的介面來查詢最新資訊，解決了資訊延遲的問題。
 
 ## 主要功能
 
@@ -20,6 +16,41 @@
 - **框架：** NestJS
 - **語言：** TypeScript
 
-## 架構參考
+---
 
-本專案將參考 [rekog-labs/MCP-Nest](https://github.com/rekog-labs/MCP-Nest) 的實作，以確保伺服器遵循 MCP 的最佳實踐與設計模式。
+## 安裝
+
+```bash
+# 安裝專案依賴
+$ npm install
+```
+
+## 執行應用程式
+
+```bash
+# 開發模式 (監看檔案變化)
+$ npm run start:dev
+
+# 監看模式
+$ npm run start
+
+# 生產模式
+$ npm run start:prod
+```
+
+## 測試
+
+```bash
+# 單元測試
+$ npm run test
+
+# 測試覆蓋率
+$ npm run test:cov
+
+# e2e 測試
+$ npm run test:e2e
+```
+
+## 授權
+
+本專案採用 [MIT](LICENSE) 授權。
