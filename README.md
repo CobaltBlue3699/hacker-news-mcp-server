@@ -11,12 +11,29 @@
 - **獲取精選新聞 (Best Stories)**
 - **獲取特定新聞的內文與留言 (Story content and comments)**
 
+## 使用 Gemini 測試 MCP Server
+
+專案提供了 PowerShell 與 Shell 腳本，方便啟動 MCP Server 並透過 Gemini 測試工具自動呼叫已提供的工具產生報告。
+
+PowerShell (Windows)
+```
+.\scripts\run-with-gemini.ps1
+```
+
+Shell (Linux / macOS)
+```
+./scripts/run-with-gemini.sh
+```
+
+以上指令會：
+- 啟動 npm start 執行 MCP Server  
+- 呼叫 Gemini CLI 並連線到剛啟動的 MCP Server  
+- 使用 MCP Server 提供的工具自動產生每日 Hacker News 報告  
+
 ## 技術選型
 
 - **框架：** NestJS
 - **語言：** TypeScript
-
----
 
 ## 安裝
 
